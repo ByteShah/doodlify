@@ -1,0 +1,22 @@
+{
+  "name": "@doodlify/asset-pipeline",
+  "version": "0.0.1",
+  "description": "Turn a part image (AI-generated or hand-drawn) into a clean, anchored, recolorable Doodlify SVG component.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "doodlify-vectorize": "src/cli.ts"
+  },
+  "scripts": {
+    "vectorize": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@doodlify/core": "workspace:*",
+    "@neplex/vectorizer": "^0.1.0",
+    "sharp": "^0.35.2",
+    "svgo": "^4.0.1"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

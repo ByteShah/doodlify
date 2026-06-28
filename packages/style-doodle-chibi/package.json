@@ -1,0 +1,21 @@
+{
+  "name": "@doodlify/style-doodle-chibi",
+  "version": "0.0.1",
+  "description": "Doodle-chibi avatar style for Doodlify — layered, recolorable SVG parts.",
+  "type": "module",
+  "license": "MIT",
+  "main": "src/index.ts",
+  "module": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts"
+    }
+  },
+  "files": ["src", "dist"],
+  "sideEffects": false,
+  "dependencies": {
+    "@doodlify/core": "workspace:*"
+  }
+}

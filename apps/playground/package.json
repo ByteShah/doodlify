@@ -1,0 +1,17 @@
+{
+  "name": "@doodlify/playground",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "contact-sheet": "tsx scripts/contact-sheet.ts",
+    "build-web": "tsx scripts/build-web.ts"
+  },
+  "dependencies": {
+    "@doodlify/core": "workspace:*",
+    "@doodlify/style-doodle-chibi": "workspace:*"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}
